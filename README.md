@@ -32,17 +32,22 @@ Dat is normaal bij een spel van een kleine maker: Windows kent de installer nog 
 |---|---|
 | Pijltjes of WASD | rijden en vliegen |
 | Omlaag, links of rechts ingedrukt houden | boren |
-| E | station gebruiken (tanken, verkopen, upgrades, garage) |
+| E | doen wat er in beeld staat: gebouw gebruiken, in- of uitstappen, oppakken |
+| Q | uitstappen aan de oppervlakte |
 | F | lading bekijken |
+| L | meldingen teruglezen |
 | Spatie | raket |
 | N | reservetank |
-| R | redding |
-| T | handboek (Field Manual) |
-| Esc | opslaan en stoppen |
+| R (twee keer) | redding, kost geld en lading |
+| V | ander kijkpunt |
+| F1 | handleiding |
+| Esc | pauzemenu |
 
 **Tip:** let op je brandstof en je romp. Kom op tijd boven om te tanken en te repareren.
 
 ## 📸 Beelden
+
+![Graven in de kleurrijke ondergrond](media/ondergrond.png)
 
 ![De nederzetting aan de oppervlakte](media/oppervlakte.png)
 
